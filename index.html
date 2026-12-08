@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BondLingua | Where language builds bonds</title>
-<meta name="description" content="BondLingua is a home for English-learning tools and practice websites: Samsen EngACE, DataBridge and more.">
+<title>Personal Statement &amp; SOP (in development) | BondLingua</title>
+<meta name="description" content="Personal Statement &amp; SOP: a planned BondLingua site. A guided space to plan, draft and revise a personal statement or statement of purpose for university and scholarship applications.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -12,293 +12,58 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --ink: #17324d;
-    --ink-soft: #3e5a77;
-    --coral: #1d63b0;
-    --coral-soft: #e3eefa;
-    --teal: #13807e;
-    --teal-soft: #d8f1f0;
-    --paper: #fbf8f3;
-    --card: #ffffff;
-    --line: #e7e1d8;
-    --muted: #6b7280;
-    --radius: 18px;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: "Inter", system-ui, sans-serif;
-    background: var(--paper);
-    color: var(--ink);
-    line-height: 1.6;
-  }
-  a { color: inherit; }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
-
-  /* Header */
-  header { padding: 22px 0; }
-  .nav { display: flex; align-items: center; justify-content: space-between; }
-  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-  .brand svg { width: 54px; height: 37px; }
-  .brand span { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 1.4rem; letter-spacing: -0.01em; }
-  .nav-links { display: flex; gap: 26px; list-style: none; }
-  .nav-links a { text-decoration: none; font-weight: 500; color: var(--ink-soft); }
-  .nav-links a:hover { color: var(--coral); }
-
-  /* Hero */
-  .hero { padding: 70px 0 90px; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center; }
-  .eyebrow { display: inline-block; background: var(--coral-soft); color: #1d4f8c; font-weight: 600; font-size: 0.82rem; letter-spacing: 0.06em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; margin-bottom: 20px; }
-  h1 { font-family: "Fraunces", serif; font-weight: 700; font-size: clamp(2.4rem, 5vw, 3.8rem); line-height: 1.08; letter-spacing: -0.02em; margin-bottom: 20px; }
-  h1 em { font-style: normal; color: var(--coral); }
-  .lead { font-size: 1.15rem; color: var(--ink-soft); max-width: 520px; margin-bottom: 32px; }
-  .btns { display: flex; gap: 14px; flex-wrap: wrap; }
-  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 22px; border-radius: 12px; font-weight: 600; text-decoration: none; transition: transform .15s, box-shadow .15s; }
-  .btn:hover { transform: translateY(-2px); }
-  .btn-primary { background: var(--ink); color: #fff; box-shadow: 0 8px 20px rgba(23,50,77,.18); }
-  .btn-ghost { background: transparent; border: 2px solid var(--line); }
-  .btn-ghost:hover { border-color: var(--ink); }
-
-  .hero-art { position: relative; aspect-ratio: 1; }
-  .hero-art svg { width: 100%; height: 100%; }
-  .float { animation: float 6s ease-in-out infinite; transform-origin: center; }
-  .float.b { animation-delay: -3s; }
-  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
-
-  /* Sections */
-  section { padding: 80px 0; }
-  .section-head { text-align: center; max-width: 620px; margin: 0 auto 48px; }
-  h2 { font-family: "Fraunces", serif; font-weight: 700; font-size: clamp(1.9rem, 3.5vw, 2.6rem); letter-spacing: -0.015em; margin-bottom: 12px; }
-  .section-head p { color: var(--ink-soft); font-size: 1.05rem; }
-
-  /* Site cards */
-  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
-  .card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(23,50,77,.10); }
-  .icon { width: 54px; height: 54px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 20px; }
-  .icon svg { width: 28px; height: 28px; }
-  .icon.coral { background: var(--coral-soft); color: var(--coral); }
-  .icon.teal { background: var(--teal-soft); color: var(--teal); }
-  .icon.grey { background: #eef0f3; color: var(--muted); }
-  .card h3 { font-family: "Fraunces", serif; font-size: 1.5rem; margin-bottom: 4px; }
-  .tag { font-size: 0.85rem; font-weight: 600; color: var(--muted); margin-bottom: 14px; }
-  .card p { color: var(--ink-soft); margin-bottom: 18px; }
-  .card ul { list-style: none; margin-bottom: 24px; flex: 1; }
-  .card li { padding-left: 24px; position: relative; margin-bottom: 8px; font-size: 0.95rem; }
-  .card li::before { content: ""; position: absolute; left: 0; top: 9px; width: 12px; height: 6px; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-45deg); opacity: .55; }
-  .card .go { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 18px; border-radius: 10px; font-weight: 600; text-decoration: none; color: #fff; }
-  .go.coral { background: var(--coral); }
-  .go.teal { background: var(--teal); }
-  .card.soon { border-style: dashed; background: transparent; }
-  .card.soon:hover { transform: none; box-shadow: none; }
-  .badge { display: inline-block; font-size: .78rem; font-weight: 600; background: #eef0f3; color: var(--muted); padding: 4px 10px; border-radius: 999px; }
-
-  /* Meaning */
-  .meaning { background: var(--ink); color: #fff; border-radius: 28px; padding: 64px 48px; }
-  .meaning h2 { color: #fff; }
-  .meaning .section-head p { color: #c6d2e3; }
-  .roots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .root { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 26px; }
-  .root .word { font-family: "Fraunces", serif; font-size: 1.7rem; color: #9fe0b0; margin-bottom: 6px; }
-  .root .origin { font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color: #9fb3cc; margin-bottom: 10px; }
-  .root p { color: #dbe4ef; font-size: .97rem; }
-
-  /* How it works */
-  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; counter-reset: step; }
-  .step { padding: 28px; border-radius: var(--radius); background: var(--card); border: 1px solid var(--line); }
-  .step::before { counter-increment: step; content: counter(step); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--coral-soft); color: var(--coral); font-weight: 700; margin-bottom: 16px; }
-  .step h3 { font-size: 1.1rem; margin-bottom: 6px; }
-  .step p { color: var(--ink-soft); font-size: .97rem; }
-
-  footer { padding: 40px 0 50px; border-top: 1px solid var(--line); margin-top: 40px; }
-  .foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; color: var(--muted); font-size: .92rem; }
-  .foot a { text-decoration: none; }
-  .foot a:hover { color: var(--coral); }
-  .foot-links { display: flex; gap: 20px; }
-
-  @media (max-width: 880px) {
-    .hero { grid-template-columns: 1fr; padding: 40px 0 60px; }
-    .hero-art { max-width: 340px; margin: 0 auto; }
-    .cards, .roots, .steps { grid-template-columns: 1fr; }
-    .nav-links { display: none; }
-    .meaning { padding: 48px 24px; }
-  }
-  @media (prefers-reduced-motion: reduce) { .float { animation: none; } html { scroll-behavior: auto; } }
+  :root { --ink:#17324d; --ink-soft:#3e5a77; --coral:#1d63b0; --coral-soft:#e3eefa; --teal:#13807e; --teal-soft:#d8f1f0; --paper:#fbf8f3; --card:#fff; --line:#e7e1d8; --muted:#6b7280; --radius:18px; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Inter",system-ui,sans-serif; background:var(--paper); color:var(--ink); line-height:1.6; }
+  a { color:inherit; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  header { padding:22px 0; }
+  .nav { display:flex; align-items:center; justify-content:space-between; }
+  .brand { display:flex; align-items:center; gap:10px; text-decoration:none; }
+  .brand svg { width:54px; height:37px; }
+  .brand span { font-family:"Poppins",sans-serif; font-weight:600; font-size:1.4rem; }
+  .back { text-decoration:none; font-weight:500; color:var(--ink-soft); }
+  .back:hover { color:var(--coral); }
+  .hero { padding:56px 0 40px; }
+  .badge { display:inline-block; font-size:.82rem; font-weight:600; letter-spacing:.04em; background:#fff4e0; color:#9a5b00; padding:6px 12px; border-radius:999px; margin-bottom:18px; }
+  h1 { font-family:"Fraunces",serif; font-weight:700; font-size:clamp(2.2rem,5vw,3.4rem); line-height:1.1; letter-spacing:-.02em; margin-bottom:8px; }
+  .tag { font-weight:600; color:var(--coral); margin-bottom:18px; }
+  .lead { font-size:1.12rem; color:var(--ink-soft); max-width:640px; }
+  section { padding:28px 0; }
+  h2 { font-family:"Fraunces",serif; font-size:1.7rem; margin-bottom:16px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:28px; }
+  .box p { color:var(--ink-soft); }
+  ul.feats { list-style:none; display:grid; gap:12px; }
+  ul.feats li { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; color:var(--ink-soft); }
+  ul.feats b { color:var(--ink); display:block; }
+  .steps { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; }
+  .step { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; }
+  .step span { display:grid; place-items:center; width:32px; height:32px; border-radius:50%; background:var(--coral-soft); color:var(--coral); font-weight:700; margin-bottom:10px; }
+  .step h3 { font-size:1rem; margin-bottom:4px; }
+  .step p { font-size:.9rem; color:var(--ink-soft); }
+  .status { background:var(--ink); color:#fff; border-radius:24px; padding:32px; }
+  .status h2 { color:#fff; }
+  .status p { color:#dbe4ef; }
+  .status a { display:inline-block; margin-top:16px; background:#fff; color:var(--ink); padding:12px 18px; border-radius:10px; font-weight:600; text-decoration:none; }
+  footer { padding:36px 0 46px; border-top:1px solid var(--line); margin-top:40px; color:var(--muted); font-size:.92rem; }
+  @media (max-width:820px) { .steps { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
-
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#">
-      <svg viewBox="0 0 152 104" aria-hidden="true"><defs><linearGradient id="hdr" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="140" y2="0"><stop offset="0" stop-color="#1d63b0"/><stop offset="0.5" stop-color="#17a2a0"/><stop offset="1" stop-color="#78c043"/></linearGradient></defs><polygon points="27.5,69 13,100 42,76.5" fill="url(#hdr)" stroke="url(#hdr)" stroke-width="4" stroke-linejoin="round"/><polygon points="124.5,69 139,100 110,76.5" fill="url(#hdr)" stroke="url(#hdr)" stroke-width="4" stroke-linejoin="round"/><polygon points="50.0,22.0 76.0,37.0 76.0,67.0 50.0,82.0 24.0,67.0 24.0,37.0" fill="none" stroke="url(#hdr)" stroke-width="12" stroke-linejoin="round"/><polygon points="102.0,22.0 128.0,37.0 128.0,67.0 102.0,82.0 76.0,67.0 76.0,37.0" fill="none" stroke="url(#hdr)" stroke-width="12" stroke-linejoin="round"/><circle cx="76" cy="67" r="8" fill="#f39a2b" stroke="#ffffff" stroke-width="3"/></svg>
-      <span>BondLingua</span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="#sites">Learning sites</a></li>
-      <li><a href="#meaning">Our name</a></li>
-      <li><a href="#how">How it works</a></li>
-    </ul>
+<header><div class="wrap nav"><a class="brand" href="/"><svg viewBox="0 0 152 104" aria-hidden="true"><defs><linearGradient id="hdr" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="140" y2="0"><stop offset="0" stop-color="#1d63b0"/><stop offset="0.5" stop-color="#17a2a0"/><stop offset="1" stop-color="#78c043"/></linearGradient></defs><polygon points="27.5,69 13,100 42,76.5" fill="url(#hdr)" stroke="url(#hdr)" stroke-width="4" stroke-linejoin="round"/><polygon points="124.5,69 139,100 110,76.5" fill="url(#hdr)" stroke="url(#hdr)" stroke-width="4" stroke-linejoin="round"/><polygon points="50.0,22.0 76.0,37.0 76.0,67.0 50.0,82.0 24.0,67.0 24.0,37.0" fill="none" stroke="url(#hdr)" stroke-width="12" stroke-linejoin="round"/><polygon points="102.0,22.0 128.0,37.0 128.0,67.0 102.0,82.0 76.0,67.0 76.0,37.0" fill="none" stroke="url(#hdr)" stroke-width="12" stroke-linejoin="round"/><circle cx="76" cy="67" r="8" fill="#f39a2b" stroke="#ffffff" stroke-width="3"/></svg><span>BondLingua</span></a><a class="back" href="/#sites">← All learning sites</a></div></header>
+<main class="wrap">
+  <div class="hero">
+    <span class="badge">In development</span>
+    <h1>Personal Statement &amp; SOP</h1>
+    <div class="tag">Tell your story for further study</div>
+    <p class="lead">A guided space to plan, draft and revise a personal statement or statement of purpose for university and scholarship applications.</p>
   </div>
-</header>
-
-<main>
-  <div class="wrap hero">
-    <div>
-      <span class="eyebrow">English learning hub</span>
-      <h1>Where language <em>builds bonds</em>.</h1>
-      <p class="lead">BondLingua brings together practice websites that help students connect with English: through ideas, data, and each other.</p>
-      <div class="btns">
-        <a class="btn btn-primary" href="#sites">Explore the sites →</a>
-        <a class="btn btn-ghost" href="#meaning">Why “BondLingua”?</a>
-      </div>
-    </div>
-    <div class="hero-art" aria-hidden="true">
-      <svg viewBox="0 0 400 400">
-        <circle cx="200" cy="200" r="170" fill="#e3eefa" opacity=".7"/>
-        <g class="float"><g transform="translate(48,121) scale(2)"><defs><linearGradient id="hero" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="140" y2="0"><stop offset="0" stop-color="#1d63b0"/><stop offset="0.5" stop-color="#17a2a0"/><stop offset="1" stop-color="#78c043"/></linearGradient></defs><polygon points="27.5,69 15,97 40.5,76.5" fill="url(#hero)" stroke="url(#hero)" stroke-width="2" stroke-linejoin="round"/><polygon points="124.5,69 137,97 111.5,76.5" fill="url(#hero)" stroke="url(#hero)" stroke-width="2" stroke-linejoin="round"/><path d="M24 37L8 27.8M128 37L144 27.8" stroke="url(#hero)" stroke-width="5" stroke-linecap="round"/><polygon points="50.0,22.0 76.0,37.0 76.0,67.0 50.0,82.0 24.0,67.0 24.0,37.0" fill="none" stroke="url(#hero)" stroke-width="6.5" stroke-linejoin="round"/><polygon points="102.0,22.0 128.0,37.0 128.0,67.0 102.0,82.0 76.0,67.0 76.0,37.0" fill="none" stroke="url(#hero)" stroke-width="6.5" stroke-linejoin="round"/><path d="M34.7 39.3L46.6 32.3M46.6 71.7L34.7 64.7M105.4 32.3L117.3 39.3M117.3 64.7L105.4 71.7" stroke="url(#hero)" stroke-width="4" stroke-linecap="round"/><ellipse cx="76" cy="52" rx="7.5" ry="13" fill="none" stroke="url(#hero)" stroke-width="3.5"/><circle cx="50.0" cy="22.0" r="5" fill="#1d63b0" stroke="#ffffff" stroke-width="2.2"/><circle cx="24.0" cy="37.0" r="5" fill="#1d63b0" stroke="#ffffff" stroke-width="2.2"/><circle cx="24.0" cy="67.0" r="5" fill="#1d63b0" stroke="#ffffff" stroke-width="2.2"/><circle cx="50.0" cy="82.0" r="5" fill="#17a2a0" stroke="#ffffff" stroke-width="2.2"/><circle cx="76.0" cy="37.0" r="5" fill="#17a2a0" stroke="#ffffff" stroke-width="2.2"/><circle cx="76.0" cy="67.0" r="5" fill="#f39a2b" stroke="#ffffff" stroke-width="2.2"/><circle cx="102.0" cy="22.0" r="5" fill="#78c043" stroke="#ffffff" stroke-width="2.2"/><circle cx="128.0" cy="37.0" r="5" fill="#78c043" stroke="#ffffff" stroke-width="2.2"/><circle cx="128.0" cy="67.0" r="5" fill="#78c043" stroke="#ffffff" stroke-width="2.2"/><circle cx="102.0" cy="82.0" r="5" fill="#17a2a0" stroke="#ffffff" stroke-width="2.2"/><circle cx="8" cy="27.8" r="4" fill="#1d63b0" stroke="#ffffff" stroke-width="2"/><circle cx="144" cy="27.8" r="4" fill="#78c043" stroke="#ffffff" stroke-width="2"/></g></g>
-      </svg>
-    </div>
-  </div>
-
-  <section id="sites">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Learning sites</h2>
-        <p>Each site focuses on one skill. Choose a site to start practising.</p>
-      </div>
-      <div class="cards">
-
-        <article class="card">
-          <div class="icon coral">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .9-5.1 4.8 1.3 6.9L12 17.8 5.8 21.1l1.3-6.9L2 9.4l7-.9z"/></svg>
-          </div>
-          <h3>Samsen EngACE</h3>
-          <div class="tag">From paragraph to essay</div>
-          <p>Process writing with AI-supported feedback: <strong>Learn → Try → Write → Check → Improve</strong>. Engage + Academic Communication in English.</p>
-          <ul>
-            <li>Paragraph, essay and IELTS Writing Task 2 modules</li>
-            <li>AI checks with band scores, comments and vocabulary upgrades</li>
-            <li>Grammar Lab with adaptive practice</li>
-            <li>Teacher-assigned class work, drafts and dashboards</li>
-          </ul>
-          <a class="go coral" data-site="engace" href="https://samsen-engace.pages.dev/" target="_blank" rel="noopener">Open Samsen EngACE →</a>
-        </article>
-
-        <article class="card">
-          <div class="icon teal">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="12" width="3" height="6"/><rect x="12" y="8" width="3" height="10"/><rect x="17" y="5" width="3" height="13"/></svg>
-          </div>
-          <h3>DataBridge</h3>
-          <div class="tag">IELTS Academic Writing Task 1</div>
-          <p>Learn to read charts and tables, spot the key patterns, and describe them in clear academic English.</p>
-          <ul>
-            <li>Lessons from data reading to writing</li>
-            <li>Practice tasks with a writing workspace</li>
-            <li>Feedback and a teacher dashboard</li>
-          </ul>
-          <a class="go teal" data-site="databridge" href="https://databridge-8ty.pages.dev/" target="_blank" rel="noopener">Open DataBridge →</a>
-        </article>
-
-        <article class="card soon">
-          <div class="icon grey">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
-          </div>
-          <h3>More coming soon</h3>
-          <div class="tag"><span class="badge">In development</span></div>
-          <p>New practice sites for reading, writing and speaking will be added here as they are ready.</p>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="meaning">
-    <div class="wrap">
-      <div class="meaning">
-        <div class="section-head">
-          <h2>What “BondLingua” means</h2>
-          <p>Our name joins two ideas: the bonds we build, and the language that builds them.</p>
-        </div>
-        <div class="roots">
-          <div class="root">
-            <div class="word">Bond</div>
-            <div class="origin">English · a link, a tie</div>
-            <p>A connection between people, between ideas, and between what students know and what they can do next.</p>
-          </div>
-          <div class="root">
-            <div class="word">Lingua</div>
-            <div class="origin">Latin · tongue, language</div>
-            <p>The root of words like <i>linguistics</i> and <i>bilingual</i>. Language is the tool that makes every bond possible.</p>
-          </div>
-          <div class="root">
-            <div class="word">BondLingua</div>
-            <div class="origin">Together · our promise</div>
-            <p>Our logo shows two rings fused by one shared bond, each with a speech tail: two voices connected through language.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="how">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>How it works</h2>
-        <p>All sites run in your web browser. There's nothing to install.</p>
-      </div>
-      <div class="steps">
-        <div class="step">
-          <h3>Pick a site</h3>
-          <p>Choose the skill you want to work on from the learning sites above.</p>
-        </div>
-        <div class="step">
-          <h3>Practise</h3>
-          <p>Work through lessons and tasks on your phone, tablet or computer.</p>
-        </div>
-        <div class="step">
-          <h3>Improve</h3>
-          <p>Use the feedback to see your progress and decide what to practise next.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section><h2>Why this site</h2><div class="box"><p>Many programmes ask applicants to explain who they are, why they chose the field and what they plan to do. Students often know their story but find it hard to organise and express in English. This site will apply the EngACE approach to that task, so feedback helps students say it better in their own words instead of writing it for them.</p></div></section>
+  <section><h2>Planned features</h2><ul class="feats"><li><b>Annotated models</b> Sample statements with each part highlighted: opening, motivation, experience, goals and closing.</li><li><b>Planning tools</b> Prompts that help students find their story: experiences, turning points and goals.</li><li><b>Drafts with AI-supported feedback</b> Comments on structure, clarity, focus and tone, never a rewritten statement.</li><li><b>Revision log</b> Students record which feedback they used and why, building feedback literacy.</li><li><b>Integrity checks</b> Writing time, typed versus pasted text and draft comparison, as in EngACE.</li><li><b>Teacher view</b> Teachers assign work, read every draft and add their own comments.</li></ul></section>
+  <section><h2>How it will work</h2><div class="steps"><div class="step"><span>1</span><h3>Learn</h3><p>Read short lessons and annotated models.</p></div><div class="step"><span>2</span><h3>Try</h3><p>Practise one part at a time with quick tasks.</p></div><div class="step"><span>3</span><h3>Write</h3><p>Draft in a calm writing space.</p></div><div class="step"><span>4</span><h3>Check</h3><p>Get feedback on structure, clarity and focus.</p></div><div class="step"><span>5</span><h3>Improve</h3><p>Revise, explain each change, and finish.</p></div></div></section>
+  <section><div class="status"><h2>Status</h2><p>Planned as the next part of the EN30220 Writing for Further Studies course. The page will link to the site here once it is ready.</p><a href="https://engace.bondlingua.com/">Try Samsen EngACE now →</a></div></section>
 </main>
-
-<footer>
-  <div class="wrap foot">
-    <div>© <span id="year"></span> BondLingua · Where language builds bonds</div>
-    <div class="foot-links">
-      <a data-site="engace" href="https://samsen-engace.pages.dev/" target="_blank" rel="noopener">EngACE</a>
-      <a data-site="databridge" href="https://databridge-8ty.pages.dev/" target="_blank" rel="noopener">DataBridge</a>
-    </div>
-  </div>
-</footer>
-
-<script>
-  /* ============================================================
-     SITE LINKS — edit here only.
-     Once engace.bondlingua.com and databridge.bondlingua.com
-     are working, set USE_CUSTOM_DOMAIN to true.
-     ============================================================ */
-  const USE_CUSTOM_DOMAIN = false;
-
-  const SITES = {
-    engace: {
-      custom: "https://engace.bondlingua.com/",
-      fallback: "https://samsen-engace.pages.dev/"
-    },
-    databridge: {
-      custom: "https://databridge.bondlingua.com/",
-      fallback: "https://databridge-8ty.pages.dev/"
-    }
-  };
-
-  document.querySelectorAll("[data-site]").forEach(function (a) {
-    const s = SITES[a.dataset.site];
-    if (s) a.href = USE_CUSTOM_DOMAIN ? s.custom : s.fallback;
-  });
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
+<footer><div class="wrap">© <span id="year"></span> BondLingua · Where language builds bonds · Planned features may change as the site is developed.</div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
 </body>
 </html>
