@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BondLingua | Where language builds bonds</title>
-<meta name="description" content="BondLingua is a home for English writing for further study: Samsen EngACE, DataBridge, and planned sites for personal statements and portfolios.">
+<meta name="description" content="BondLingua is a home for English writing for further study: Samsen EngACE, DataBridge, WishCraft for university-admission portfolios, and a planned site for personal statements.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -97,6 +97,36 @@
   .card.soon:hover { transform: none; box-shadow: none; }
   .badge { display: inline-block; font-size: .78rem; font-weight: 600; background: #eef0f3; color: var(--muted); padding: 4px 10px; border-radius: 999px; }
 
+  /* WishCraft */
+  .icon.violet { background: #efe9fb; color: #6b46c1; }
+  .go.violet { background: #6b46c1; }
+  .badge.soon { background: #efe9fb; color: #5a3aa8; }
+  .wc { position: relative; overflow: hidden; border-radius: 28px; padding: 64px 48px; color: #fff;
+        background: radial-gradient(120% 90% at 85% 0%, #5b3fb3 0%, rgba(91,63,179,0) 55%), linear-gradient(160deg, #241a4d 0%, #17324d 100%); }
+  .wc .stars { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: .55; }
+  .wc-top { position: relative; display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; margin-bottom: 44px; }
+  .wc .eyebrow { background: rgba(255,255,255,.12); color: #e9dcff; }
+  .wc h2 { color: #fff; font-size: clamp(2rem, 4vw, 2.9rem); }
+  .wc h2 em { font-style: normal; color: #f5c46b; }
+  .wc .tagline { font-family: "Fraunces", serif; font-size: 1.2rem; color: #e9dcff; margin-bottom: 14px; }
+  .wc p.lead { color: #d6d9ec; margin-bottom: 26px; }
+  .wc .btn-primary { background: #f5c46b; color: #241a4d; box-shadow: 0 8px 22px rgba(245,196,107,.25); }
+  .wc .btn-ghost { color: #fff; border-color: rgba(255,255,255,.3); }
+  .wc .btn-ghost:hover { border-color: #fff; }
+  .wc .btn.disabled { opacity: .6; pointer-events: none; }
+  .wc-what { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 18px; padding: 26px 28px; }
+  .wc-what h3 { font-size: 1rem; text-transform: uppercase; letter-spacing: .08em; color: #c9b8f5; margin-bottom: 12px; }
+  .wc-what ul { list-style: none; }
+  .wc-what li { padding-left: 26px; position: relative; margin-bottom: 9px; color: #e6e8f5; font-size: .97rem; }
+  .wc-what li::before { content: "✦"; position: absolute; left: 0; top: 0; color: #f5c46b; }
+  .spells { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; counter-reset: spell; }
+  .spell { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 16px; padding: 22px; }
+  .spell .num { counter-increment: spell; font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #c9b8f5; margin-bottom: 8px; }
+  .spell .num::before { content: "Step " counter(spell) " · "; }
+  .spell h4 { font-family: "Fraunces", serif; font-size: 1.25rem; margin-bottom: 6px; color: #fff; }
+  .spell p { color: #d6d9ec; font-size: .93rem; }
+  .wc-note { position: relative; margin-top: 28px; text-align: center; color: #c9b8f5; font-size: .95rem; }
+
   /* Meaning */
   .meaning { background: var(--ink); color: #fff; border-radius: 28px; padding: 64px 48px; }
   .meaning h2 { color: #fff; }
@@ -123,10 +153,12 @@
   @media (max-width: 880px) {
     .hero { grid-template-columns: 1fr; padding: 40px 0 60px; }
     .hero-art { max-width: 340px; margin: 0 auto; }
-    .cards, .roots, .steps { grid-template-columns: 1fr; }
+    .cards, .roots, .steps, .spells, .wc-top { grid-template-columns: 1fr; }
+    .wc { padding: 48px 24px; }
     .nav-links { display: none; }
     .meaning { padding: 48px 24px; }
   }
+  @media (min-width: 881px) and (max-width: 1020px) { .spells { grid-template-columns: repeat(2, 1fr); } }
   @media (prefers-reduced-motion: reduce) { .float { animation: none; } html { scroll-behavior: auto; } }
 </style>
 </head>
@@ -140,6 +172,7 @@
     </a>
     <ul class="nav-links">
       <li><a href="#sites">Learning sites</a></li>
+      <li><a href="#wishcraft">WishCraft</a></li>
       <li><a href="#meaning">Our name</a></li>
       <li><a href="#how">How it works</a></li>
     </ul>
@@ -151,7 +184,7 @@
     <div>
       <span class="eyebrow">English learning hub</span>
       <h1>Where language <em>builds bonds</em>.</h1>
-      <p class="lead">BondLingua brings together practice websites that help students connect with English: through ideas, data, and each other.</p>
+      <p class="lead">BondLingua brings together practice websites that help students connect with English: through ideas, data, their own stories, and each other.</p>
       <div class="btns">
         <a class="btn btn-primary" href="#sites">Explore the sites →</a>
         <a class="btn btn-ghost" href="#meaning">Why “BondLingua”?</a>
@@ -169,7 +202,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2>Learning sites</h2>
-        <p>Four platforms for writing for further study: two you can use now, and two in development.</p>
+        <p>Four platforms for writing for further study: essays, data reports, admission portfolios and personal statements.</p>
       </div>
       <div class="cards">
 
@@ -214,16 +247,80 @@
           <a class="go ghost" href="/statement.html">See what is coming →</a>
         </article>
 
-        <article class="card soon">
-          <div class="icon grey">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v13H3z"/><path d="M8 7V4h8v3"/><path d="M3 12h18"/></svg>
+        <article class="card">
+          <div class="icon violet">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20L15 9"/><path d="M15 9l2-2"/><path d="M18 2v3M16.5 3.5h3"/><path d="M21 8v2M20 9h2"/><path d="M11 3v2M10 4h2"/></svg>
           </div>
-          <h3>Portfolio</h3>
-          <div class="tag">Show what you can do · <span class="badge dev">In development</span></div>
-          <p>Build an English-language portfolio for university admission: achievements, evidence and reflections, organised the way each programme asks.</p>
-          <a class="go ghost" href="/portfolio.html">See what is coming →</a>
+          <h3>WishCraft</h3>
+          <div class="tag">University admission portfolios · <span class="badge soon" data-wc-badge>Opening soon</span></div>
+          <p>Turn your activities, projects and achievements into a clear English portfolio that shows who you are and why you belong in your dream programme.</p>
+          <ul>
+            <li>Self-discovery tasks to find your story</li>
+            <li>Model portfolio pages with annotated examples</li>
+            <li>Writing frames for About Me, activities and reflections</li>
+            <li>Checklists to match what each programme asks for</li>
+          </ul>
+          <a class="go violet" data-site="wishcraft" href="#wishcraft">Meet WishCraft →</a>
         </article>
 
+      </div>
+    </div>
+  </section>
+
+  <section id="wishcraft">
+    <div class="wrap">
+      <div class="wc">
+        <svg class="stars" viewBox="0 0 1000 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="#fff">
+          <circle cx="80" cy="60" r="1.6"/><circle cx="220" cy="140" r="1.1"/><circle cx="340" cy="40" r="1.4"/><circle cx="470" cy="110" r="1"/>
+          <circle cx="610" cy="50" r="1.5"/><circle cx="760" cy="150" r="1.1"/><circle cx="900" cy="70" r="1.7"/><circle cx="960" cy="230" r="1.2"/>
+          <circle cx="40" cy="300" r="1.2"/><circle cx="150" cy="450" r="1.5"/><circle cx="520" cy="480" r="1.1"/><circle cx="840" cy="440" r="1.4"/>
+          <path d="M955 30l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#f5c46b" opacity=".8"/>
+          <path d="M30 480l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#f5c46b" opacity=".7"/>
+        </svg>
+        <div class="wc-top">
+          <div>
+            <span class="eyebrow">New · Portfolio writing</span>
+            <h2>WishCraft: turn your wish into a <em>portfolio</em>.</h2>
+            <p class="tagline">Awaken Your Witchcraft. Manifest Your Future.</p>
+            <p class="lead">Your experiences are the ingredients; English is the spell. WishCraft guides you, step by step, to write a university-admission portfolio that is honest, specific and truly yours.</p>
+            <div class="btns">
+              <a class="btn btn-primary" data-site="wishcraft" data-wc-btn href="#wishcraft">Opening soon ✦</a>
+              <a class="btn btn-ghost" href="#sites">See all sites</a>
+            </div>
+          </div>
+          <div class="wc-what">
+            <h3>What you will write</h3>
+            <ul>
+              <li>An About Me page that introduces you in your own voice</li>
+              <li>Short, vivid descriptions of activities, projects and awards</li>
+              <li>Reflections: what you learned and how you grew</li>
+              <li>A clear link between your story and the programme you want</li>
+            </ul>
+          </div>
+        </div>
+        <div class="spells">
+          <div class="spell">
+            <div class="num">Discover</div>
+            <h4>Find your spark</h4>
+            <p>Map your interests, strengths and turning points to find the story only you can tell.</p>
+          </div>
+          <div class="spell">
+            <div class="num">Gather</div>
+            <h4>Collect your evidence</h4>
+            <p>Choose the activities, projects and results that best prove your story, and drop the rest.</p>
+          </div>
+          <div class="spell">
+            <div class="num">Craft</div>
+            <h4>Write each page</h4>
+            <p>Use models and sentence frames to describe what you did, why it mattered and what you learned.</p>
+          </div>
+          <div class="spell">
+            <div class="num">Polish</div>
+            <h4>Revise and present</h4>
+            <p>Check clarity, accuracy and fit with each programme, then put your portfolio together.</p>
+          </div>
+        </div>
+        <p class="wc-note">Every draft is one step closer. Keep crafting; never give up on your wish.</p>
       </div>
     </div>
   </section>
@@ -286,6 +383,7 @@
     <div class="foot-links">
       <a data-site="engace" href="https://samsen-engace.pages.dev/" target="_blank" rel="noopener">EngACE</a>
       <a data-site="databridge" href="https://databridge-8ty.pages.dev/" target="_blank" rel="noopener">DataBridge</a>
+      <a href="#wishcraft">WishCraft</a>
     </div>
   </div>
 </footer>
@@ -297,6 +395,10 @@
      are working, set USE_CUSTOM_DOMAIN to true.
      ============================================================ */
   const USE_CUSTOM_DOMAIN = true;
+
+  /* WishCraft: set to true once wishcraft.bondlingua.com is online.
+     The badge changes to "Live" and the buttons open the site. */
+  const WISHCRAFT_LIVE = false;
 
   const SITES = {
     engace: {
@@ -310,9 +412,22 @@
   };
 
   document.querySelectorAll("[data-site]").forEach(function (a) {
+    if (a.dataset.site === "wishcraft") {
+      if (!WISHCRAFT_LIVE) return;
+      a.href = "https://wishcraft.bondlingua.com/";
+      a.target = "_blank"; a.rel = "noopener";
+      if (a.hasAttribute("data-wc-btn")) a.textContent = "Open WishCraft ✦";
+      else a.textContent = "Open WishCraft →";
+      return;
+    }
     const s = SITES[a.dataset.site];
     if (s) a.href = USE_CUSTOM_DOMAIN ? s.custom : s.fallback;
   });
+  if (WISHCRAFT_LIVE) {
+    document.querySelectorAll("[data-wc-badge]").forEach(function (b) {
+      b.textContent = "Live"; b.className = "badge live";
+    });
+  }
   document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 </body>
