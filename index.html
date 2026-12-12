@@ -1,587 +1,399 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="bondlingua">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Raison | Personal Statements &amp; Statements of Purpose · BondLingua</title>
-<meta name="description" content="Raison teaches students to plan, draft and revise a personal statement or statement of purpose for further study. Part of BondLingua.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BondLingua — English for Further Study</title>
+<meta name="description" content="BondLingua: English for Further Study by Sutthiphan Hiranpruk, Samsenwittayalai School. Writing practice, IELTS, university portfolios, personal statements and SOPs.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%23C0396B'/%3E%3Cstop offset='1' stop-color='%232E4FA8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill='none' stroke='url(%23g)' stroke-width='7' stroke-linejoin='round'%3E%3Cpath d='M30 12 47.3 22v20L30 52 12.7 42V22Z'/%3E%3Cpath d='M64.6 12 82 22v20L64.6 52 47.3 42V22Z'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+  // Send old pages.dev visitors to the real domain
+  if (location.hostname.endsWith('.pages.dev')) location.replace('https://bondlingua.com' + location.pathname + location.search + location.hash);
+</script>
 <style>
-  :root {
-    --sky1: #17324d;
-    --sky2: #1d63b0;
-    --sky3: #17a2a0;
-    --sky4: #13807e;
-    --sky5: #78c043;
-    --glow: #f39a2b;
-    --bg: #fbf8f3;
-    --paper: #ffffff;
-    --ink: #17324d;
-    --ink-soft: #3e5a77;
-    --accent: #1d63b0;
-    --accent-deep: #1d4f8c;
-    --accent-soft: #e3eefa;
-    --accent2: #13807e;
-    --accent2-soft: #d8f1f0;
-    --accent2-deep: #0d5f5d;
-    --line: #e7e1d8;
-    --shadow: rgba(23,50,77,.14);
-    --rod: #17a2a0;
-    --seal: #1d63b0;
-    --hero-em: #f39a2b;
-    --hero-lead: #dbe7f3;
-    --hero-btn: #f39a2b;
-    --hero-btn-ink: #17324d;
-    --deep: #17324d;
-    --deep-soft: #c6d2e3;
-    --deep-eyebrow: #9fe0b0;
-    --wood: #17324d;
-    --wood-edge: #0f2238;
-    --drawer: #e3eefa;
-    --drawer-ink: #17324d;
-    --drawer-on: #13807e;
-    --knob: #17a2a0;
-    --bad-bg: #fff4e0;
-    --bad-ink: #9a5b00;
-    --good-bg: #d8f1f0;
-    --good-ink: #0d5f5d;
-    --lantern: #f39a2b;
-    --wall-dark: #17324d;
-    --fontlink: https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap;
-    --head-font: "Fraunces", Georgia, serif;
-    --body-font: "Inter", system-ui, sans-serif;
-    --hero-bg: radial-gradient(60% 90% at 90% 100%, rgba(120,192,67,.55) 0%, transparent 60%), radial-gradient(55% 80% at 100% 10%, rgba(23,162,160,.6) 0%, transparent 65%), linear-gradient(150deg, #17324d 0%, #1d4f8c 55%, #1d63b0 100%);
-    --extra: 
-  /* Hub theme */
-  .brand .seal { background: linear-gradient(135deg, #1d63b0, #17a2a0 55%, #78c043); }
-  .scroll::before, .scroll::after { background: linear-gradient(90deg, #1d63b0, #17a2a0, #78c043); }
-  .method { background: radial-gradient(80% 120% at 100% 0%, rgba(23,162,160,.35) 0%, transparent 60%), #17324d; }
-  .step:nth-child(3n+1) { border-top: 4px solid #1d63b0; } .step:nth-child(3n+2) { border-top: 4px solid #17a2a0; } .step:nth-child(3n) { border-top: 4px solid #78c043; }
-  .meter-fill { background: linear-gradient(90deg, #1d63b0, #17a2a0, #78c043); }
-  .meter-fill.over { background: #f39a2b; }
-  footer { border-top: 4px solid transparent; border-image: linear-gradient(90deg, #1d63b0, #17a2a0, #78c043) 1; }
-;
-    --radius: 18px;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body { font-family: var(--body-font); background: var(--bg); color: var(--ink); line-height: 1.6; }
-  a { color: inherit; }
-  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
-  h1, h2, h3, h4 { font-family: var(--head-font); letter-spacing: -0.01em; }
-  h2 { font-size: clamp(1.9rem, 3.5vw, 2.6rem); line-height: 1.15; margin-bottom: 12px; }
-  .eyebrow { display: inline-block; font-weight: 600; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-deep); margin-bottom: 16px; }
-  section { padding: 84px 0; }
-  .section-head { text-align: center; max-width: 660px; margin: 0 auto 44px; }
-  .section-head p { color: var(--ink-soft); font-size: 1.05rem; }
-  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 12px; font-weight: 600; text-decoration: none; border: 0; cursor: pointer; font-size: 1rem; font-family: inherit; transition: transform .15s, box-shadow .15s, background .15s; }
-  .btn:hover { transform: translateY(-2px); }
-  .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 10px 24px var(--shadow); }
-  .btn-ghost { background: transparent; border: 2px solid var(--line); color: var(--ink); }
-  .btn-ghost:hover { border-color: var(--ink); }
-  .btn-sm { padding: 9px 14px; font-size: .92rem; border-radius: 10px; }
+:root{
+  --crimson:#C0396B; --ink:#1E1C26; --mist:#ECEDF2; --royal:#2E4FA8; --gold:#D9C25A;
+  --crimson-deep:#9C2A55; --royal-deep:#223C85; --gold-deep:#8A7420;
+  --m1:#2E4FA8; --m2:#1F7A8C; --m3:#C0396B; --m4:#6B3FA0;
+  --bg:var(--mist); --surface:#FFFFFF; --text:#1E1C26; --muted:#5A5868; --line:rgba(30,28,38,.12);
+  --accent-text:var(--crimson-deep); --gold-text:var(--gold-deep);
+  --shadow:0 18px 40px -22px rgba(30,28,38,.35);
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Poppins','IBM Plex Sans Thai',system-ui,sans-serif;
+  --thai:'IBM Plex Sans Thai','Poppins',sans-serif;
+}
+[data-theme="dark"]{
+  --bg:color-mix(in srgb,var(--ink) 88%,#000); --surface:color-mix(in srgb,var(--ink) 92%,#fff); --text:#ECEDF2; --muted:#A9A7B8; --line:rgba(236,237,242,.12);
+  --accent-text:color-mix(in srgb,var(--crimson) 60%,#fff); --gold-text:var(--gold);
+  --shadow:0 18px 40px -22px rgba(0,0,0,.8);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.65;transition:background .3s,color .3s}
+a{color:inherit}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.thai{font-family:var(--thai);line-height:1.8}
 
-  /* ---------- Hero ---------- */
-  .hero { position: relative; color: #fff; overflow: hidden; display: flex; flex-direction: column; background: var(--hero-bg); }
-  .hero-nav { position: relative; z-index: 3; display: flex; justify-content: space-between; align-items: center; padding: 22px 0; }
-  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-  .brand .seal { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: var(--seal); color: #fff; font-family: var(--head-font); font-weight: 700; font-size: 1.3rem; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
-  .brand span { font-family: var(--head-font); font-weight: 700; font-size: 1.45rem; }
-  .hero-nav ul { display: flex; gap: 24px; list-style: none; }
-  .hero-nav ul a { text-decoration: none; font-weight: 500; opacity: .9; }
-  .hero-nav ul a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
-  .hero-copy { position: relative; z-index: 3; padding: 56px 0 110px; max-width: 640px; }
-  .hero .eyebrow { background: rgba(255,255,255,.16); color: #fff; backdrop-filter: blur(4px); }
-  .hero h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 1.04; margin-bottom: 18px; text-shadow: 0 4px 24px rgba(0,0,0,.25); }
-  .hero h1 em { font-style: normal; color: var(--hero-em); }
-  .hero .lead { font-size: 1.15rem; color: var(--hero-lead); margin-bottom: 30px; max-width: 540px; }
-  .hero .btn-ghost { color: #fff; border-color: rgba(255,255,255,.45); }
-  .hero .btn-ghost:hover { border-color: #fff; }
-  .hero .btn-primary { background: var(--hero-btn); color: var(--hero-btn-ink); }
+/* ---------- NAV ---------- */
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--ink) 92%,transparent);backdrop-filter:blur(10px);border-bottom:2px solid var(--gold)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:1rem}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--mist);font-weight:600;font-size:1.25rem;letter-spacing:-.01em}
+.brand svg{width:46px;height:31px}
+.brand b{color:var(--gold);font-weight:600}
+.navlinks{display:flex;align-items:center;gap:1.6rem}
+.navlinks a{color:#C9C8D4;text-decoration:none;font-size:.9rem;font-weight:500;transition:color .2s}
+.navlinks a:hover{color:var(--gold)}
+.toggle{background:transparent;border:1.5px solid color-mix(in srgb,var(--gold) 60%,transparent);color:var(--gold);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:1rem;display:grid;place-items:center}
+.toggle:hover{background:color-mix(in srgb,var(--gold) 14%,transparent)}
 
-  /* ---------- Compare ---------- */
-  .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-  .scroll { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; position: relative; }
-  .scroll::before, .scroll::after { content: ""; position: absolute; left: 18px; right: 18px; height: 10px; border-radius: 6px; background: var(--rod); }
-  .scroll::before { top: -5px; } .scroll::after { bottom: -5px; }
-  .scroll h3 { font-size: 1.6rem; margin-bottom: 2px; }
-  .scroll .sub { color: var(--ink-soft); font-weight: 600; font-size: .92rem; margin-bottom: 18px; }
-  .scroll dl { display: grid; grid-template-columns: 120px 1fr; gap: 10px 14px; }
-  .scroll dt { font-weight: 600; color: var(--accent-deep); font-size: .9rem; text-transform: uppercase; letter-spacing: .05em; padding-top: 2px; }
-  .scroll dd { color: var(--ink-soft); }
-  .compare-note { margin-top: 26px; text-align: center; color: var(--ink-soft); }
-  .compare-note b { color: var(--ink); }
+@media(max-width:820px){.navlinks a{display:none}}
 
-  /* ---------- Method ---------- */
-  .method { background: var(--deep); color: #fff; border-radius: 28px; padding: 64px 48px; position: relative; overflow: hidden; }
-  .method h2 { color: #fff; }
-  .method .section-head p { color: var(--deep-soft); }
-  .method .eyebrow { background: rgba(255,255,255,.12); color: var(--deep-eyebrow); }
-  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; counter-reset: s; position: relative; }
-  .step { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.15); border-radius: 16px; padding: 24px; }
-  .step .n { counter-increment: s; font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--deep-eyebrow); margin-bottom: 6px; }
-  .step .n::before { content: "Step " counter(s) " · "; }
-  .step h4 { font-size: 1.3rem; margin-bottom: 6px; }
-  .step p { color: var(--deep-soft); font-size: .95rem; }
+/* ---------- HERO ---------- */
+.hero{position:relative;overflow:hidden;background:var(--ink);color:var(--mist);padding:6.5rem 0 7rem}
+.hero::before{content:"";position:absolute;inset:0;
+  background:
+   radial-gradient(600px 420px at 85% 20%,color-mix(in srgb,var(--royal) 60%,transparent),transparent 70%),
+   radial-gradient(520px 380px at 10% 90%,color-mix(in srgb,var(--crimson) 50%,transparent),transparent 70%);
+}
+.rays{position:absolute;inset:0;opacity:.18;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:1.4rem}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--gold)}
+.hero h1{font-family:var(--serif);font-size:clamp(2.8rem,6vw,4.8rem);line-height:1.02;font-weight:700;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero h1 span{background:linear-gradient(90deg,color-mix(in srgb,var(--crimson) 65%,#fff),color-mix(in srgb,var(--royal) 55%,#fff));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{margin:1.5rem 0 2rem;font-size:1.08rem;color:#C9C8D4;max-width:34rem}
+.btns{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--ink);box-shadow:0 10px 30px -10px color-mix(in srgb,var(--gold) 75%,transparent)}
+.btn-ghost{border:1.5px solid rgba(236,237,242,.35);color:var(--mist)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
 
-  /* ---------- Cabinet ---------- */
-  .cabinet-wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px; align-items: start; }
-  .cabinet { background: var(--wood); border-radius: 20px; padding: 18px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; box-shadow: inset 0 0 0 4px var(--wood-edge), 0 18px 40px var(--shadow); }
-  .drawer { background: var(--drawer); border: 0; border-radius: 10px; padding: 16px 8px 12px; cursor: pointer; font-family: inherit; color: var(--drawer-ink); text-align: center; position: relative; transition: transform .15s, background .15s; min-height: 96px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
-  .drawer::before { content: ""; width: 26px; height: 6px; border-radius: 4px; background: var(--knob); display: block; margin-bottom: 4px; }
-  .drawer:hover { transform: translateY(-2px); }
-  .drawer[aria-pressed="true"] { background: var(--drawer-on); color: #fff; }
-  .drawer[aria-pressed="true"]::before { background: #fff; }
-  .drawer .dname { font-family: var(--head-font); font-weight: 700; font-size: 1.02rem; line-height: 1.2; }
-  .drawer .dfor { font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; opacity: .75; }
-  .label-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; position: sticky; top: 20px; }
-  .label-card .for { display: inline-block; font-size: .76rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-deep); margin-bottom: 10px; }
-  .label-card h3 { font-size: 1.7rem; margin-bottom: 8px; }
-  .label-card p { color: var(--ink-soft); margin-bottom: 14px; }
-  .label-card h4 { font-family: var(--body-font); font-size: .82rem; text-transform: uppercase; letter-spacing: .07em; color: var(--accent-deep); margin: 14px 0 6px; }
-  .label-card ul { padding-left: 18px; color: var(--ink-soft); }
-  .label-card li { margin-bottom: 4px; }
-  .label-card blockquote { border-left: 4px solid var(--accent2); background: var(--accent2-soft); padding: 12px 16px; border-radius: 0 10px 10px 0; font-family: var(--head-font); font-size: 1.02rem; color: var(--ink); }
+/* hero emblem */
+.emblem{position:relative;aspect-ratio:1;max-width:420px;justify-self:center;width:100%}
+.emblem svg{width:100%;height:100%;filter:drop-shadow(0 20px 50px color-mix(in srgb,var(--royal) 50%,transparent))}
+.orbit{animation:spin 60s linear infinite;transform-origin:50% 50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.orbit{animation:none}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.emblem{max-width:280px;order:-1}}
 
-  /* ---------- Blueprint ---------- */
-  .tabs { display: inline-flex; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 4px; margin-bottom: 26px; }
-  .tabs button { border: 0; background: transparent; padding: 10px 18px; border-radius: 9px; font-weight: 600; font-family: inherit; font-size: .98rem; cursor: pointer; color: var(--ink-soft); }
-  .tabs button[aria-selected="true"] { background: var(--accent); color: #fff; }
-  .center { text-align: center; }
-  .blueprint { display: grid; gap: 14px; max-width: 820px; margin: 0 auto; }
-  .bp-row { display: grid; grid-template-columns: 70px 1fr; gap: 18px; align-items: stretch; }
-  .bp-pct { border-radius: 12px; background: var(--accent-soft); color: var(--accent-deep); display: grid; place-items: center; font-weight: 700; font-size: 1.05rem; }
-  .bp-body { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 18px 22px; }
-  .bp-body h4 { font-size: 1.15rem; margin-bottom: 4px; }
-  .bp-body p { color: var(--ink-soft); font-size: .96rem; }
-  .bp-body .ask { margin-top: 8px; font-size: .9rem; color: var(--accent-deep); font-weight: 500; }
+/* ---------- STATS STRIP ---------- */
+.strip{background:var(--crimson);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.strip div.s{padding:1.4rem .5rem;border-right:1px solid rgba(255,255,255,.2)}
+.strip div.s:last-child{border-right:0}
+.strip b{display:block;font-family:var(--serif);font-size:2rem;line-height:1;color:var(--gold)}
+.strip span{font-size:.82rem;opacity:.92}
+@media(max-width:640px){.strip .wrap{grid-template-columns:repeat(2,1fr)}.strip div.s:nth-child(2){border-right:0}}
 
-  /* ---------- Remedies ---------- */
-  .remedies { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .remedy { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; }
-  .remedy .tagx { font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: .07em; color: var(--accent2-deep); margin-bottom: 6px; }
-  .remedy h4 { font-size: 1.2rem; margin-bottom: 8px; }
-  .remedy .why { color: var(--ink-soft); font-size: .93rem; margin-bottom: 12px; flex: 1; }
-  .ex { font-size: .92rem; padding: 10px 12px; border-radius: 10px; margin-top: 8px; }
-  .ex.bad { background: var(--bad-bg); color: var(--bad-ink); }
-  .ex.good { background: var(--good-bg); color: var(--good-ink); }
-  .ex b { display: block; font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; margin-bottom: 2px; }
+/* ---------- SECTIONS ---------- */
+section{padding:6rem 0}
+.sec-head{max-width:46rem;margin-bottom:3.2rem}
+.kicker{font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--accent-text)}
+.sec-head h2{font-family:var(--serif);font-size:clamp(2.2rem,4.5vw,3.3rem);line-height:1.08;margin:.5rem 0 1rem}
+.sec-head p{color:var(--muted);font-size:1.03rem}
 
-  /* ---------- Workbench ---------- */
-  .bench { background: var(--paper); border: 1px solid var(--line); border-radius: 24px; padding: 34px; box-shadow: 0 18px 40px var(--shadow); }
-  .bench-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-bottom: 22px; }
-  .bench-top .tabs { margin-bottom: 0; background: var(--bg); }
-  .meter { flex: 1; min-width: 240px; max-width: 420px; }
-  .meter-label { display: flex; justify-content: space-between; font-size: .88rem; color: var(--ink-soft); margin-bottom: 6px; }
-  .meter-bar { height: 10px; background: var(--bg); border-radius: 999px; overflow: hidden; border: 1px solid var(--line); }
-  .meter-fill { height: 100%; width: 0; background: var(--accent); border-radius: 999px; transition: width .25s, background .25s; }
-  .meter-fill.over { background: var(--accent2); }
-  .limit { display: flex; align-items: center; gap: 8px; font-size: .9rem; color: var(--ink-soft); }
-  .limit input { width: 80px; padding: 7px 9px; border: 1px solid var(--line); border-radius: 8px; font-family: inherit; font-size: .95rem; background: var(--bg); color: var(--ink); }
-  .fields { display: grid; gap: 18px; }
-  .field label { display: block; font-family: var(--head-font); font-weight: 700; font-size: 1.12rem; margin-bottom: 2px; }
-  .field .hint { font-size: .9rem; color: var(--ink-soft); margin-bottom: 8px; }
-  .field textarea { width: 100%; min-height: 110px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; font-family: inherit; font-size: 1rem; line-height: 1.55; background: var(--bg); color: var(--ink); resize: vertical; }
-  .field textarea:focus, .limit input:focus { outline: 3px solid var(--accent-soft); border-color: var(--accent); }
-  .field .wc { text-align: right; font-size: .8rem; color: var(--ink-soft); margin-top: 4px; }
-  .bench-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; align-items: center; }
-  .saved { font-size: .88rem; color: var(--ink-soft); margin-left: auto; }
+/* ---------- PATHWAY ---------- */
+.path{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;position:relative}
+.path::before{content:"";position:absolute;top:38px;left:12%;right:12%;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 10px,transparent 10px 18px)}
+.step{position:relative;text-align:center;padding:0 .4rem}
+.step .num{width:84px;height:84px;margin:0 auto 1.2rem;border-radius:50%;display:grid;place-items:center;background:#fff;border:3px solid var(--gold);box-shadow:0 0 0 5px var(--bg),0 10px 24px -12px var(--c);position:relative;z-index:1}
+.step .num img,.step .num .wc-logo{width:54px;height:54px;object-fit:contain;border-radius:12px}
+.step .num .rn{position:absolute;right:-6px;bottom:-4px;min-width:28px;height:28px;padding:0 6px;border-radius:999px;background:var(--c);color:#fff;font-family:var(--serif);font-weight:700;font-size:.95rem;display:grid;place-items:center;border:2px solid var(--gold)}
+.wc-logo{display:grid;place-items:center;background:linear-gradient(135deg,#7C4DDB,#A585F2)}
+.wc-logo svg{width:60%;height:60%}
+.step h3{font-size:1.1rem;margin-bottom:.25rem}
+.step .mod{font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-text);margin-bottom:.6rem}
+.step p{font-size:.9rem;color:var(--muted)}
+@media(max-width:820px){.path{grid-template-columns:1fr 1fr;row-gap:2.5rem}.path::before{display:none}}
+@media(max-width:480px){.path{grid-template-columns:1fr}}
 
-  /* ---------- Checklist ---------- */
-  .checklist { max-width: 760px; margin: 0 auto; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 30px; }
-  .checklist label { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; border-bottom: 1px dashed var(--line); cursor: pointer; }
-  .checklist label:last-of-type { border-bottom: 0; }
-  .checklist input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--accent); flex-shrink: 0; }
-  .check-progress { text-align: center; margin-top: 18px; font-weight: 600; color: var(--accent-deep); }
+/* ---------- MODULES ---------- */
+.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.mods{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{--c:var(--royal);position:relative;background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:2.1rem 2rem 1.8rem;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:linear-gradient(90deg,var(--c),var(--gold))}
+.card .tag{align-self:flex-start;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;padding:.3rem .75rem;border-radius:999px;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--c)}
+[data-theme="dark"] .card .tag{color:color-mix(in srgb,var(--c) 55%,#fff)}
+.card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-bottom:1.1rem}
+.card .icon{width:60px;height:60px;border-radius:16px;background:#fff;display:grid;place-items:center;flex-shrink:0;padding:6px;box-shadow:0 0 0 2px color-mix(in srgb,var(--gold) 60%,transparent)}
+.card .icon img,.card .icon .wc-logo{width:100%;height:100%;object-fit:contain;border-radius:11px}
+.card h3{font-family:var(--serif);font-size:2.1rem;line-height:1;margin:.9rem 0 .35rem}
+.card .motto{font-style:italic;color:var(--accent-text);font-size:.95rem;margin-bottom:1rem}
+.card p.d{color:var(--muted);font-size:.94rem;margin-bottom:1.1rem}
+.card ul{list-style:none;display:grid;gap:.45rem;margin-bottom:1.6rem}
+.card li{font-size:.9rem;padding-left:1.5rem;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;transform:rotate(45deg);background:var(--gold)}
+.card .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.1rem;border-top:1px dashed var(--line)}
+.card .url{font-size:.8rem;color:var(--muted);font-family:ui-monospace,Menlo,monospace}
+.card .go{background:var(--c);color:#fff;padding:.65rem 1.2rem;border-radius:999px;text-decoration:none;font-weight:600;font-size:.88rem;display:inline-flex;gap:.4rem;align-items:center;transition:gap .2s}
+.card .go:hover{gap:.75rem}
+.card.engace{--c:var(--m1)}
+.card.databridge{--c:var(--m2)}
+.card.wishcraft{--c:var(--m3)}
+.card.raison{--c:var(--m4)}
+@media(max-width:820px){.mods{grid-template-columns:1fr}}
 
-  footer { padding: 40px 0 50px; border-top: 1px solid var(--line); margin-top: 30px; color: var(--ink-soft); font-size: .92rem; }
-  .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; align-items: center; }
-  .foot a { text-decoration: none; font-weight: 600; color: var(--accent-deep); }
-  .foot a:hover { text-decoration: underline; }
 
-  .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(80px); background: var(--ink); color: #fff; padding: 12px 20px; border-radius: 12px; font-weight: 500; transition: transform .25s; z-index: 10; }
-  .toast.show { transform: translateX(-50%) translateY(0); }
+/* ---------- ABOUT ---------- */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:2.2rem}
+.panel h3{font-family:var(--serif);font-size:1.9rem;margin-bottom:.8rem;line-height:1.1}
+.panel p{color:var(--muted);margin-bottom:.9rem;font-size:.96rem}
+.eq{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin:1.2rem 0}
+.eq span{padding:.5rem 1rem;border-radius:12px;font-weight:600;font-size:.95rem}
+.eq .a{background:var(--royal);color:#fff}
+.eq .b{background:var(--crimson);color:#fff}
+.eq .c{background:var(--gold);color:var(--ink)}
+.eq i{font-style:normal;color:var(--muted);font-weight:600}
+.teacher{background:linear-gradient(150deg,var(--royal-deep),var(--ink) 70%);color:var(--mist);border:2px solid var(--gold)}
+.teacher p{color:#C9C8D4}
+.teacher .kicker{color:var(--gold)}
+.teacher h3{color:#fff}
+.teacher .th{font-family:var(--thai);font-size:1.05rem;color:var(--gold);margin:-.3rem 0 1rem}
+.school{display:flex;gap:1rem;align-items:center;margin-top:1.4rem;padding:1rem 1.1rem;border-radius:14px;background:rgba(255,255,255,.06)}
+.school .crest{width:46px;height:46px;border-radius:12px;background:var(--crimson);display:grid;place-items:center;flex-shrink:0;border:2px solid var(--gold)}
+.school .crest svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2}
+.school b{display:block}
+.school span{font-family:var(--thai);font-size:.88rem;color:#C9C8D4}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
 
-  @media (max-width: 900px) {
-    .compare, .cabinet-wrap, .remedies, .steps { grid-template-columns: 1fr; }
-    .cabinet { grid-template-columns: repeat(3, 1fr); }
-    .hero-nav ul { display: none; }
-    .method { padding: 48px 22px; }
-    .hero-copy { padding-bottom: 80px; padding-top: 36px; }
-    .label-card { position: static; }
-    .scroll dl { grid-template-columns: 1fr; gap: 2px; }
-    .scroll dd { margin-bottom: 10px; }
-    .bench { padding: 22px; }
-  }
-  @media (min-width: 901px) and (max-width: 1040px) { .remedies { grid-template-columns: repeat(2, 1fr); } }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+/* ---------- FOOTER ---------- */
+footer{background:var(--ink);color:#A9A7B8;padding:3.2rem 0 2rem;border-top:3px solid var(--crimson)}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:var(--gold);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.9rem}
+footer a{display:block;text-decoration:none;font-size:.9rem;margin-bottom:.45rem;color:#C9C8D4}
+footer a:hover{color:var(--gold)}
+footer .tl{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--mist);margin:.8rem 0}
+.copy{grid-column:1/-1;border-top:1px solid rgba(236,237,242,.1);padding-top:1.4rem;margin-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+@media(max-width:720px){footer .wrap{grid-template-columns:1fr}}
 
-  /* Hub theme */
-  .brand .seal { background: linear-gradient(135deg, #1d63b0, #17a2a0 55%, #78c043); }
-  .scroll::before, .scroll::after { background: linear-gradient(90deg, #1d63b0, #17a2a0, #78c043); }
-  .method { background: radial-gradient(80% 120% at 100% 0%, rgba(23,162,160,.35) 0%, transparent 60%), #17324d; }
-  .step:nth-child(3n+1) { border-top: 4px solid #1d63b0; } .step:nth-child(3n+2) { border-top: 4px solid #17a2a0; } .step:nth-child(3n) { border-top: 4px solid #78c043; }
-  .meter-fill { background: linear-gradient(90deg, #1d63b0, #17a2a0, #78c043); }
-  .meter-fill.over { background: #f39a2b; }
-  footer { border-top: 4px solid transparent; border-image: linear-gradient(90deg, #1d63b0, #17a2a0, #78c043) 1; }
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-<header class="hero">
+<!-- reusable logo -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="bl-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" style="stop-color:var(--crimson)"/><stop offset=".55" style="stop-color:color-mix(in srgb,var(--crimson),var(--royal))"/><stop offset="1" style="stop-color:var(--royal)"/>
+    </linearGradient>
+    <symbol id="bl-mark" viewBox="0 0 96 64">
+      <g fill="none" stroke="url(#bl-grad)" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M30 12 47.3 22v20L30 52 12.7 42V22Z"/>
+        <path d="M64.6 12 82 22v20L64.6 52 47.3 42V22Z"/>
+      </g>
+      <path d="M17.5 45 9 59 26.5 50.2Z" fill="url(#bl-grad)"/>
+      <path d="M68 13.8 86 5 77.2 19Z" fill="url(#bl-grad)"/>
+      <circle cx="47.3" cy="32" r="4.2" style="fill:var(--gold)"/>
+    </symbol>
+  </defs>
+</svg>
 
-  <div class="wrap" style="width:100%">
-    <nav class="hero-nav">
-      <a class="brand" href="#"><span class="seal">理</span><span>Raison</span></a>
-      <ul>
-        <li><a href="#compare">PS or SOP?</a></li>
-        <li><a href="#cabinet">Ingredients</a></li>
-        <li><a href="#blueprint">Structure</a></li>
-        <li><a href="#workbench">Workbench</a></li>
-      </ul>
-    </nav>
-    <div class="hero-copy">
-      <span class="eyebrow">Personal Statements &amp; Statements of Purpose</span>
-      <h1>Every statement needs a <em>reason</em>.</h1>
-      <p class="lead">Like a careful apothecary, you gather the right ingredients, measure them, and blend them into one clear remedy. Raison helps you find your reasons for further study and write them in your own voice.</p>
-      <div style="display:flex;gap:14px;flex-wrap:wrap">
-        <a class="btn btn-primary" href="#workbench">Open the workbench →</a>
-        <a class="btn btn-ghost" href="#compare">PS or SOP?</a>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><svg><use href="#bl-mark"/></svg><span>Bond<b>Lingua</b></span></a>
+    <div class="navlinks">
+      <a href="#pathway">Pathway</a>
+      <a href="#modules">Modules</a>
+      <a href="#about">About</a>
+      <button class="toggle" id="themeBtn" aria-label="Switch light or dark theme">☾</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <svg class="rays" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g style="stroke:var(--gold)" stroke-width="1.2">
+      <line x1="900" y1="160" x2="0" y2="0"/><line x1="900" y1="160" x2="0" y2="300"/><line x1="900" y1="160" x2="0" y2="700"/>
+      <line x1="900" y1="160" x2="400" y2="700"/><line x1="900" y1="160" x2="1200" y2="700"/><line x1="900" y1="160" x2="1200" y2="0"/>
+      <line x1="900" y1="160" x2="600" y2="0"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">English for Further Study</div>
+      <h1>From your first paragraph to your <em>offer letter</em>, <span>in English.</span></h1>
+      <p class="lead">BondLingua brings together four practice sites for students preparing for university: academic writing, IELTS, admission portfolios, and personal statements. Each module covers one stage of the journey.</p>
+      <div class="btns">
+        <a class="btn btn-gold" href="#modules">Explore the modules →</a>
+        <a class="btn btn-ghost" href="#pathway">See the pathway</a>
       </div>
+    </div>
+
+    <div class="emblem" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <defs>
+          <radialGradient id="core" cx="50%" cy="50%" r="50%">
+            <stop offset="0" style="stop-color:var(--royal)" stop-opacity=".55"/><stop offset="1" style="stop-color:var(--ink)" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="200" cy="200" r="190" fill="url(#core)"/>
+        <g class="orbit">
+          <circle cx="200" cy="200" r="170" fill="none" style="stroke:var(--gold)" stroke-width="1.2" stroke-dasharray="3 9" opacity=".7"/>
+          <circle cx="200" cy="30" r="9" style="fill:var(--m1);stroke:var(--gold)" stroke-width="2"/>
+          <circle cx="370" cy="200" r="9" style="fill:var(--m2);stroke:var(--gold)" stroke-width="2"/>
+          <circle cx="200" cy="370" r="9" style="fill:var(--m3);stroke:var(--gold)" stroke-width="2"/>
+          <circle cx="30" cy="200" r="9" style="fill:var(--m4);stroke:var(--gold)" stroke-width="2"/>
+        </g>
+        <circle cx="200" cy="200" r="128" fill="none" stroke="#ECEDF2" stroke-opacity=".12" stroke-width="1"/>
+        <use href="#bl-mark" x="70" y="113" width="260" height="174"/>
+      </svg>
     </div>
   </div>
 </header>
 
-<main>
-  <!-- Compare -->
-  <section id="compare">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Read the prescription</span>
-        <h2>Personal statement or statement of purpose?</h2>
-        <p>They look alike, but they answer different questions. Always read what your programme asks for first.</p>
-      </div>
-      <div class="compare">
-        <div class="scroll">
-          <h3>Personal Statement</h3>
-          <div class="sub">Who are you, and how did you become you?</div>
-          <dl>
-            <dt>Used for</dt><dd>Undergraduate admission (UCAS, Common App), scholarships, some master's programmes</dd>
-            <dt>Focus</dt><dd>Your story, character, values and growth</dd>
-            <dt>Looks</dt><dd>Mostly back and inward: moments that shaped you and what you learned</dd>
-            <dt>Tone</dt><dd>Personal, reflective, vivid; you may tell one story in detail</dd>
-            <dt>Length</dt><dd>Often 500–650 words (Common App ≤650; UCAS 4,000 characters)</dd>
-          </dl>
-        </div>
-        <div class="scroll">
-          <h3>Statement of Purpose</h3>
-          <div class="sub">What will you study, why here, and what next?</div>
-          <dl>
-            <dt>Used for</dt><dd>Master's and PhD programmes, research posts, some professional courses</dd>
-            <dt>Focus</dt><dd>Your academic goals, preparation, research interests and fit</dd>
-            <dt>Looks</dt><dd>Mostly forward: your plan, the programme and your career</dd>
-            <dt>Tone</dt><dd>Professional, focused, evidence-based</dd>
-            <dt>Length</dt><dd>Often 500–1,000 words, or 1–2 pages</dd>
-          </dl>
-        </div>
-      </div>
-      <p class="compare-note">Short rule: a <b>personal statement</b> shows <b>who you are</b>. A <b>statement of purpose</b> shows <b>what you will do</b>. Good writing does a little of both.</p>
-    </div>
-  </section>
+<div class="strip">
+  <div class="wrap">
+    <div class="s"><b>4</b><span>practice modules</span></div>
+    <div class="s"><b>1</b><span>pathway to university</span></div>
+    <div class="s"><b>IELTS</b><span>Writing Tasks 1 & 2</span></div>
+    <div class="s"><b>PS · SOP</b><span>application writing</span></div>
+  </div>
+</div>
 
-  <!-- Method -->
-  <section style="padding-top:0">
-    <div class="wrap">
-      <div class="method">
-        <div class="section-head">
-          <span class="eyebrow">The method</span>
-          <h2>Six steps from idea to final draft</h2>
-          <p>A good remedy is never rushed. Work through each step, and come back to earlier steps when you need to.</p>
+<section id="pathway">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">The pathway</div>
+      <h2>Four stages, one destination: the university you want.</h2>
+      <p>Each stage builds on the one before it. Start where you are now; you don't need to begin at stage one.</p>
+    </div>
+    <div class="path">
+      <div class="step reveal"><div class="num" style="--c:var(--m1)"><img src="https://engace.bondlingua.com/img/engace-icon.png" alt="EngACE logo"><span class="rn">I</span></div><div class="mod">EngACE</div><h3>Build</h3><p>Write clear paragraphs and essays, then improve them with feedback.</p></div>
+      <div class="step reveal"><div class="num" style="--c:var(--m2)"><img src="https://databridge.bondlingua.com/favicon.svg" alt="DataBridge logo"><span class="rn">II</span></div><div class="mod">DataBridge</div><h3>Prove</h3><p>Describe charts and data for IELTS Academic Writing Task 1.</p></div>
+      <div class="step reveal"><div class="num" style="--c:var(--m3)"><span class="wc-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4M22 5h-4M4 17v2M5 18H3"/></svg></span><span class="rn">III</span></div><div class="mod">WishCraft</div><h3>Present</h3><p>Build an English portfolio that shows admissions teams who you are.</p></div>
+      <div class="step reveal"><div class="num" style="--c:var(--m4)"><img src="https://raison.bondlingua.com/raison-favicon-180.png" alt="Raison logo"><span class="rn">IV</span></div><div class="mod">Raison</div><h3>Declare</h3><p>Write a Personal Statement and a Statement of Purpose in your own voice.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="modules" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">The modules</div>
+      <h2>Everything you need to apply for further study in English.</h2>
+      <p>Each module is a separate site with its own lessons and practice. Open any one to start.</p>
+    </div>
+    <div class="mods">
+
+      <article class="card engace reveal">
+        <div class="top">
+          <div><span class="tag">Stage I · Academic writing</span><h3>EngACE</h3><div class="motto">Learn → Try → Write → Check → Improve</div></div>
+          <div class="icon"><img src="https://engace.bondlingua.com/img/engace-icon.png" alt="EngACE logo"></div>
         </div>
-        <div class="steps">
-          <div class="step"><div class="n">Read</div><h4>Read the prescription</h4><p>Underline every question in the prompt, the word or character limit, and what the reader wants to know.</p></div>
-          <div class="step"><div class="n">Gather</div><h4>Gather ingredients</h4><p>List experiences, books, projects, problems and people that matter. Write more than you need.</p></div>
-          <div class="step"><div class="n">Measure</div><h4>Measure and plan</h4><p>Pick the three or four strongest ingredients and give each a paragraph and a purpose.</p></div>
-          <div class="step"><div class="n">Brew</div><h4>Brew the first draft</h4><p>Write fast and honestly. Don't polish yet. Get your ideas and examples onto the page.</p></div>
-          <div class="step"><div class="n">Taste</div><h4>Taste and revise</h4><p>Read it aloud. Cut what is general, add what is specific, and check each paragraph links to your goal.</p></div>
-          <div class="step"><div class="n">Seal</div><h4>Seal and submit</h4><p>Check grammar, length and the programme's name. Ask a teacher to read it, then use the final checklist.</p></div>
+        <p class="d">The writing base for further study. Practise the paragraphs and essays that university courses and English tests require, with AI feedback on every draft.</p>
+        <ul><li>Paragraph and essay structure</li><li>IELTS Writing Task 2 essays</li><li>AI feedback and revision cycles</li></ul>
+        <div class="foot"><span class="url">engace.bondlingua.com</span><a class="go" href="https://engace.bondlingua.com">Open EngACE <span>→</span></a></div>
+      </article>
+
+      <article class="card databridge reveal">
+        <div class="top">
+          <div><span class="tag">Stage II · IELTS Task 1</span><h3>DataBridge</h3><div class="motto">Turn numbers into clear English</div></div>
+          <div class="icon"><img src="https://databridge.bondlingua.com/favicon.svg" alt="DataBridge logo"></div>
         </div>
-      </div>
-    </div>
-  </section>
+        <p class="d">A self-study site for IELTS Academic Writing Task 1. Learn to describe charts, tables, maps and processes, the skill you need for an overseas or international programme.</p>
+        <ul><li>Line, bar, pie charts and tables</li><li>Overview, key features and comparisons</li><li>Language for trends and data</li></ul>
+        <div class="foot"><span class="url">databridge.bondlingua.com</span><a class="go" href="https://databridge.bondlingua.com">Open DataBridge <span>→</span></a></div>
+      </article>
 
-  <!-- Cabinet -->
-  <section id="cabinet">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">The ingredient cabinet</span>
-        <h2>Open a drawer to learn each ingredient</h2>
-        <p>Strong statements are blended from a few well-chosen ingredients. Click a drawer to see what it is, what to ask yourself, and an example.</p>
-      </div>
-      <div class="cabinet-wrap">
-        <div class="cabinet" id="drawers" role="group" aria-label="Ingredient drawers"></div>
-        <div class="label-card" id="label" aria-live="polite"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Blueprint -->
-  <section id="blueprint" style="padding-top:20px">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">The recipe</span>
-        <h2>A structure you can follow</h2>
-        <p>These are flexible plans, not strict rules. The percentages show roughly how many words each part takes.</p>
-      </div>
-      <div class="center"><div class="tabs" role="tablist" id="bp-tabs">
-        <button role="tab" aria-selected="true" data-bp="ps">Personal Statement</button>
-        <button role="tab" aria-selected="false" data-bp="sop">Statement of Purpose</button>
-      </div></div>
-      <div class="blueprint" id="bp"></div>
-    </div>
-  </section>
-
-  <!-- Remedies -->
-  <section id="remedies">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Common ailments</span>
-        <h2>Six problems, six remedies</h2>
-        <p>These are the problems readers see most often. Each one comes with a weak and a stronger example.</p>
-      </div>
-      <div class="remedies" id="remedy-list"></div>
-    </div>
-  </section>
-
-  <!-- Workbench -->
-  <section id="workbench">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">The workbench</span>
-        <h2>Draft your statement here</h2>
-        <p>Answer each part in your own words. Your writing saves in this browser only. Copy or download it when you're ready to share it with your teacher.</p>
-      </div>
-      <div class="bench">
-        <div class="bench-top">
-          <div class="tabs" role="tablist" id="wb-tabs">
-            <button role="tab" aria-selected="true" data-wb="ps">Personal Statement</button>
-            <button role="tab" aria-selected="false" data-wb="sop">Statement of Purpose</button>
-          </div>
-          <div class="meter">
-            <div class="meter-label"><span id="total">0 words</span><span class="limit">Word limit <input type="number" id="limit" min="50" step="10" value="650" aria-label="Word limit"></span></div>
-            <div class="meter-bar"><div class="meter-fill" id="fill"></div></div>
-          </div>
+      <article class="card wishcraft reveal">
+        <div class="top">
+          <div><span class="tag">Stage III · Portfolio</span><h3>WishCraft</h3><div class="motto">Awaken Your Witchcraft. Manifest Your Future.</div></div>
+          <div class="icon"><span class="wc-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4M22 5h-4M4 17v2M5 18H3"/></svg></span></div>
         </div>
-        <div class="fields" id="fields"></div>
-        <div class="bench-actions">
-          <button class="btn btn-primary btn-sm" id="copy">Copy full draft</button>
-          <button class="btn btn-ghost btn-sm" id="download">Download .txt</button>
-          <button class="btn btn-ghost btn-sm" id="clear">Clear this draft</button>
-          <span class="saved" id="saved">Saved in this browser</span>
+        <p class="d">Build an English admission portfolio for university applications. Select your best work, write about it in English, and present yourself clearly.</p>
+        <ul><li>Portfolio structure and sections</li><li>Writing about projects and achievements</li><li>Examples in English</li></ul>
+        <div class="foot"><span class="url">wishcraft.bondlingua.com</span><a class="go" href="https://wishcraft.bondlingua.com">Open WishCraft <span>→</span></a></div>
+      </article>
+
+      <article class="card raison reveal">
+        <div class="top">
+          <div><span class="tag">Stage IV · PS &amp; SOP</span><h3>Raison</h3><div class="motto">Your raison d'être, in your own words</div></div>
+          <div class="icon"><img src="https://raison.bondlingua.com/raison-favicon-180.png" alt="Raison logo"></div>
+        </div>
+        <p class="d">Raison d'Être → Raison d'Écrire. Learn how a Personal Statement differs from a Statement of Purpose, then write both, step by step, about your own story and goals.</p>
+        <ul><li>Personal Statement vs Statement of Purpose</li><li>Finding and shaping your story</li><li>Drafting, revising and final checks</li></ul>
+        <div class="foot"><span class="url">raison.bondlingua.com</span><a class="go" href="https://raison.bondlingua.com">Open Raison <span>→</span></a></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">About</div>
+      <h2>Where language builds bonds.</h2>
+    </div>
+    <div class="about">
+      <div class="panel reveal">
+        <div class="kicker">The name</div>
+        <h3>Bond + lingua</h3>
+        <div class="eq"><span class="a">Bond</span><i>+</i><span class="b">Lingua</span><i>=</i><span class="c">BondLingua</span></div>
+        <p><strong>Bond</strong> comes from the meaning of the teacher's Thai name, and <strong>lingua</strong> is Latin for "language." Together, they mean the connection that a language makes possible: between students and ideas, and between students and the universities they hope to join.</p>
+        <p>Say it aloud and you'll hear <strong>bilingual</strong>: <em>bond-lingua</em>, <em>bi-lingual</em>. Both share the Latin root <em>lingua</em>, and "bi" means two, the same idea as the two joined rings: your first language and English, working together.</p>
+        <p>The logo shows two hexagon rings joined by one shared bond, like a molecule. Each ring has a speech-bubble tail: two voices connected through language.</p>
+      </div>
+      <div class="panel teacher reveal">
+        <div class="kicker">The teacher</div>
+        <h3>Sutthiphan Hiranpruk</h3>
+        <p>English teacher at Samsenwittayalai School. He teaches academic writing, English for science, and writing for further studies to upper-secondary students, and supervises student research projects.</p>
+        <p>He made every BondLingua module for his own classes, so the practice matches what students actually need to apply for university.</p>
+        <div class="school">
+          <div class="crest"><svg viewBox="0 0 24 24"><path d="M3 10 12 5l9 5-9 5Z"/><path d="M7 12v4c2.5 2 7.5 2 10 0v-4"/></svg></div>
+          <div><b>Samsenwittayalai School</b><span>Bangkok, Thailand</span></div>
         </div>
       </div>
     </div>
-  </section>
-
-  <!-- Checklist -->
-  <section id="checklist" style="padding-top:20px">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Before you seal it</span>
-        <h2>Final checklist</h2>
-        <p>Tick each item before you submit.</p>
-      </div>
-      <div class="checklist" id="checks"></div>
-      <p class="check-progress" id="check-progress"></p>
-    </div>
-  </section>
-</main>
+  </div>
+</section>
 
 <footer>
-  <div class="wrap foot">
-    <div>Raison · Part of <a href="https://bondlingua.com/">BondLingua</a>, where language builds bonds<br><span style="font-size:.88rem">Created and developed by <b>Sutthiphan Hiranpruk</b>, Samsenwittayalai School</span></div>
-    <a href="https://bondlingua.com/">← Back to all BondLingua sites</a>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#top" style="display:flex"><svg><use href="#bl-mark"/></svg><span>Bond<b>Lingua</b></span></a>
+      <div class="tl">Where language builds bonds.</div>
+      <p style="font-size:.88rem">English for Further Study · Sutthiphan Hiranpruk<br>Samsenwittayalai School</p>
+    </div>
+    <div>
+      <h4>Modules</h4>
+      <a href="https://engace.bondlingua.com">EngACE</a>
+      <a href="https://databridge.bondlingua.com">DataBridge</a>
+      <a href="https://wishcraft.bondlingua.com">WishCraft</a>
+      <a href="https://raison.bondlingua.com">Raison</a>
+    </div>
+    <div>
+      <h4>On this page</h4>
+      <a href="#pathway">The pathway</a>
+      <a href="#about">About BondLingua</a>
+    </div>
+    <div class="copy"><span>© 2026 BondLingua · Sutthiphan Hiranpruk, Samsenwittayalai School</span><span>bondlingua.com</span></div>
   </div>
 </footer>
-<div class="toast" id="toast" role="status"></div>
 
 <script>
-(function () {
-  /* ---------- Ingredient drawers ---------- */
-  var ING = [
-    { n: "Hook", f: "Both", d: "Your first one or two sentences. They make the reader want to keep going.", q: ["What moment, question or image starts your story?", "Can you begin in the middle of an action?"], e: "The first time I mixed two chemicals my teacher had warned me about, nothing exploded. That was the problem." },
-    { n: "Spark", f: "Both", d: "Where your interest began. A specific experience, not a general love of the subject.", q: ["When did you first care about this field?", "What did you see, read or do?"], e: "Watching my grandmother sort her pills into a weekly box made me wonder who decides how medicine is measured." },
-    { n: "Evidence", f: "Both", d: "Proof that your interest is real: projects, courses, competitions, reading, research or work.", q: ["What have you done about your interest?", "Which result or number can you show?"], e: "I led a team of four that surveyed 312 students about sleep, and presented our results at the provincial science fair." },
-    { n: "Turning point", f: "PS", d: "A moment that changed how you think or what you want. The heart of many personal statements.", q: ["When did you change your mind?", "What was hard, and what did you do?"], e: "When our project failed in the final week, I learned that asking for help is a skill, not a weakness." },
-    { n: "Reflection", f: "Both", d: "What you learned and how you grew. Reflection turns a story into a statement.", q: ["Why does this experience matter?", "What do you do differently now?"], e: "I now see mistakes as data. Each wrong answer tells me which question to ask next." },
-    { n: "Values", f: "PS", d: "What you care about and believe. Show values through actions, not adjectives.", q: ["What would you defend even when it's hard?", "Which action shows this value?"], e: "Every Saturday for two years I tutored younger students at our temple school, because I believe learning should be free." },
-    { n: "Context", f: "Both", d: "Your background or challenges. Explain them briefly and focus on what you did.", q: ["Is there anything the reader needs to understand?", "How did you respond to it?"], e: "As the first in my family to apply to university, I taught myself the application process through online guides." },
-    { n: "Academic prep", f: "SOP", d: "The courses, skills and methods that prepare you for advanced study.", q: ["Which modules or skills matter most?", "What can you already do with them?"], e: "My coursework in statistics and Python allowed me to clean and model a dataset of 10,000 hospital records." },
-    { n: "Research interest", f: "SOP", d: "The questions you want to explore. Be specific enough to show you've read about them.", q: ["What problem do you want to work on?", "What do you already know about it?"], e: "I want to study how low-cost sensors can detect early signs of crop disease in small Thai farms." },
-    { n: "Fit", f: "SOP", d: "Why this programme or university, with real details: modules, professors, labs, opportunities.", q: ["Which modules or staff match your goal?", "What can you offer them?"], e: "Dr. Lee's work on rural health data and the programme's field placement module match the research I want to do." },
-    { n: "Goals", f: "Both", d: "Where you want to go next. Short-term and long-term, linked to the programme.", q: ["What will you do after you graduate?", "How does this course get you there?"], e: "After graduating, I plan to join a public health agency in Thailand and design data tools for rural clinics." },
-    { n: "Closing", f: "Both", d: "The final lines. Connect back to your hook or spark, and look forward.", q: ["How has your story changed since the first line?", "What last idea should stay with the reader?"], e: "I still think about my grandmother's pill box, but now I want to build the system that fills it safely." }
-  ];
-  var drawers = document.getElementById("drawers"), label = document.getElementById("label");
-  function showIng(i) {
-    var g = ING[i];
-    drawers.querySelectorAll(".drawer").forEach(function (b, j) { b.setAttribute("aria-pressed", j === i ? "true" : "false"); });
-    label.innerHTML = '<span class="for">' + (g.f === "Both" ? "PS &amp; SOP" : g.f) + '</span><h3>' + g.n + '</h3><p>' + g.d + '</p><h4>Ask yourself</h4><ul>' +
-      g.q.map(function (q) { return "<li>" + q + "</li>"; }).join("") + '</ul><h4>Example</h4><blockquote>' + g.e + '</blockquote>';
-  }
-  ING.forEach(function (g, i) {
-    var b = document.createElement("button");
-    b.className = "drawer"; b.type = "button";
-    b.innerHTML = '<span class="dname">' + g.n + '</span><span class="dfor">' + (g.f === "Both" ? "PS · SOP" : g.f) + '</span>';
-    b.addEventListener("click", function () { showIng(i); });
-    drawers.appendChild(b);
-  });
-  showIng(0);
+(function(){
+  // theme
+  const root=document.documentElement, btn=document.getElementById('themeBtn');
+  let saved=null; try{saved=localStorage.getItem('bl-theme')}catch(e){}
+  const apply=t=>{root.setAttribute('data-theme',t);btn.textContent=t==='dark'?'☀':'☾'};
+  apply(saved||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+  btn.addEventListener('click',()=>{const t=root.getAttribute('data-theme')==='dark'?'light':'dark';apply(t);try{localStorage.setItem('bl-theme',t)}catch(e){}});
 
-  /* ---------- Blueprints ---------- */
-  var BP = {
-    ps: [
-      ["10%", "Hook", "Open with a specific moment, image or question from your life.", "What scene can the reader see?"],
-      ["25%", "Spark and story", "Tell the experience that started your interest or shaped who you are.", "What happened, and why did it matter to you?"],
-      ["30%", "Growth and evidence", "Show what you did next: activities, challenges, and what you learned from them.", "Which two or three examples prove your growth?"],
-      ["20%", "Why this subject", "Link your story to the course you are applying for.", "How does the course continue your story?"],
-      ["15%", "Closing", "Return to your opening idea and look ahead to your future.", "What does the reader remember about you?"]
-    ],
-    sop: [
-      ["10%", "Introduction and goal", "State your field and your main academic or career goal clearly.", "In one sentence, what do you want to study and why?"],
-      ["20%", "Academic background", "Describe the courses, skills and results that prepare you.", "Which modules or methods matter most?"],
-      ["25%", "Research and experience", "Explain projects, research, internships or work, and what you found.", "What did you do, and what did you learn?"],
-      ["25%", "Why this programme", "Name specific modules, professors, labs or opportunities that fit your goal.", "Why here, and not somewhere else?"],
-      ["20%", "Career goals and closing", "Explain your short- and long-term plans and how the programme helps.", "What will you contribute after you graduate?"]
-    ]
-  };
-  var bp = document.getElementById("bp");
-  function showBP(k) {
-    document.querySelectorAll("#bp-tabs button").forEach(function (b) { b.setAttribute("aria-selected", b.dataset.bp === k ? "true" : "false"); });
-    bp.innerHTML = BP[k].map(function (r) {
-      return '<div class="bp-row"><div class="bp-pct">' + r[0] + '</div><div class="bp-body"><h4>' + r[1] + '</h4><p>' + r[2] + '</p><div class="ask">Ask: ' + r[3] + '</div></div></div>';
-    }).join("");
-  }
-  document.querySelectorAll("#bp-tabs button").forEach(function (b) { b.addEventListener("click", function () { showBP(b.dataset.bp); }); });
-  showBP("ps");
 
-  /* ---------- Remedies ---------- */
-  var REM = [
-    ["Listing, not telling", "The résumé in sentences", "A list of achievements without a story or reflection. The reader learns what you did, but not who you are.", "I was class president, won a debate prize, joined the science club and volunteered at a hospital.", "Running the class budget taught me that a good leader listens first. When two clubs wanted the same funds, I…"],
-    ["Weak opening", "The famous quote", "Opening with a quote or a dictionary definition uses someone else's words for your most important line.", "Albert Einstein once said, \"Imagination is more important than knowledge.\"", "At 2 a.m., with my robot's arm stuck in mid-air, I finally understood why engineers love failure."],
-    ["Too general", "Telling, not showing", "Words like passionate, hardworking and curious are claims. Readers believe actions and details.", "I am very passionate about biology and I always work hard.", "I spent my summer counting fireflies in our village to test whether street lights change their behaviour."],
-    ["No fit", "Generic praise", "Praising a university's reputation tells the reader nothing about why you belong there.", "Your university is world-famous and has excellent facilities.", "The Sustainable Cities module and Prof. Tan's urban heat research match my project on Bangkok rooftop gardens."],
-    ["Missing reflection", "Hardship without growth", "A difficult story alone is not enough. The reader wants to see what you did and learned.", "My family had many problems, so my life was very hard.", "Working in my parents' shop after school taught me to plan my study time in 30-minute blocks, a habit I still use."],
-    ["Unnatural language", "Thesaurus overdose", "Rare, long words make writing harder to read and can change your meaning. Clear and precise is better.", "I possess an indefatigable proclivity for ameliorating societal predicaments.", "I enjoy solving problems that make daily life easier for people in my community."]
-  ];
-  document.getElementById("remedy-list").innerHTML = REM.map(function (r) {
-    return '<div class="remedy"><div class="tagx">' + r[0] + '</div><h4>' + r[1] + '</h4><p class="why">' + r[2] + '</p><div class="ex bad"><b>Weak</b>' + r[3] + '</div><div class="ex good"><b>Stronger</b>' + r[4] + '</div></div>';
-  }).join("");
-
-  /* ---------- Workbench ---------- */
-  var WB = {
-    ps: { limit: 650, parts: [
-      ["hook", "Hook", "Begin with a specific moment, image or question."],
-      ["spark", "Spark and story", "What experience started your interest or shaped you?"],
-      ["growth", "Growth and evidence", "What did you do next? What did you learn?"],
-      ["subject", "Why this subject", "How does the course continue your story?"],
-      ["close", "Closing", "Return to your opening and look ahead."]
-    ]},
-    sop: { limit: 1000, parts: [
-      ["intro", "Introduction and goal", "Your field and your main goal, in one or two sentences."],
-      ["academic", "Academic background", "Courses, skills and results that prepare you."],
-      ["research", "Research and experience", "Projects, research, internships or work, and what you found."],
-      ["fit", "Why this programme", "Specific modules, professors, labs or opportunities."],
-      ["career", "Career goals and closing", "Your short- and long-term plans."]
-    ]}
-  };
-  var KEY = "raison-workbench-v1";
-  var store = {};
-  try { store = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { store = {}; }
-  var mode = store.mode || "ps";
-  var fields = document.getElementById("fields"), limitIn = document.getElementById("limit");
-  function words(s) { var m = s.trim().match(/\S+/g); return m ? m.length : 0; }
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} document.getElementById("saved").textContent = "Saved in this browser"; }
-  function draftText() {
-    var d = store[mode] || {};
-    return WB[mode].parts.map(function (p) { return (d[p[0]] || "").trim(); }).filter(Boolean).join("\n\n");
-  }
-  function update() {
-    var d = store[mode] || {}, total = 0;
-    WB[mode].parts.forEach(function (p) {
-      var n = words(d[p[0]] || ""); total += n;
-      var w = document.getElementById("wc-" + p[0]); if (w) w.textContent = n + " words";
-    });
-    var lim = parseInt(limitIn.value, 10) || WB[mode].limit;
-    document.getElementById("total").textContent = total + " / " + lim + " words";
-    var fill = document.getElementById("fill");
-    fill.style.width = Math.min(100, total / lim * 100) + "%";
-    fill.classList.toggle("over", total > lim);
-  }
-  function render() {
-    document.querySelectorAll("#wb-tabs button").forEach(function (b) { b.setAttribute("aria-selected", b.dataset.wb === mode ? "true" : "false"); });
-    store[mode] = store[mode] || {};
-    limitIn.value = store[mode]._limit || WB[mode].limit;
-    fields.innerHTML = "";
-    WB[mode].parts.forEach(function (p) {
-      var f = document.createElement("div"); f.className = "field";
-      f.innerHTML = '<label for="f-' + p[0] + '">' + p[1] + '</label><div class="hint">' + p[2] + '</div><textarea id="f-' + p[0] + '"></textarea><div class="wc" id="wc-' + p[0] + '"></div>';
-      var ta = f.querySelector("textarea");
-      ta.value = store[mode][p[0]] || "";
-      ta.addEventListener("input", function () { store[mode][p[0]] = ta.value; document.getElementById("saved").textContent = "Saving…"; update(); clearTimeout(render.t); render.t = setTimeout(save, 400); });
-      fields.appendChild(f);
-    });
-    update();
-  }
-  document.querySelectorAll("#wb-tabs button").forEach(function (b) { b.addEventListener("click", function () { mode = b.dataset.wb; store.mode = mode; save(); render(); }); });
-  limitIn.addEventListener("input", function () { store[mode]._limit = parseInt(limitIn.value, 10) || ""; save(); update(); });
-  var toast = document.getElementById("toast");
-  function say(t) { toast.textContent = t; toast.classList.add("show"); clearTimeout(say.t); say.t = setTimeout(function () { toast.classList.remove("show"); }, 2200); }
-  document.getElementById("copy").addEventListener("click", function () {
-    var t = draftText(); if (!t) { say("Write something first."); return; }
-    if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { say("Draft copied."); }, function () { say("Copy failed. Try Download."); });
-    else say("Copy isn't available here. Try Download.");
-  });
-  document.getElementById("download").addEventListener("click", function () {
-    var t = draftText(); if (!t) { say("Write something first."); return; }
-    var a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([t], { type: "text/plain;charset=utf-8" }));
-    a.download = (mode === "ps" ? "personal-statement" : "statement-of-purpose") + ".txt";
-    document.body.appendChild(a); a.click(); a.remove();
-  });
-  document.getElementById("clear").addEventListener("click", function () {
-    var b = this;
-    if (b.dataset.confirm) { store[mode] = {}; save(); render(); b.textContent = "Clear this draft"; delete b.dataset.confirm; say("Draft cleared."); return; }
-    b.dataset.confirm = "1"; b.textContent = "Click again to clear";
-    setTimeout(function () { if (b.dataset.confirm) { delete b.dataset.confirm; b.textContent = "Clear this draft"; } }, 3000);
-  });
-  render();
-
-  /* ---------- Checklist ---------- */
-  var CHECK = [
-    "I answered every question in the prompt.",
-    "My statement is within the word or character limit.",
-    "My first two sentences are specific and make the reader want to continue.",
-    "Every paragraph has a clear purpose and links to my goal.",
-    "I showed my qualities through actions and examples, not just adjectives.",
-    "I explained what I learned, not only what I did.",
-    "I named the correct programme and university (and checked them twice).",
-    "It sounds like me when I read it aloud.",
-    "A teacher or trusted reader has given me feedback.",
-    "I checked grammar, spelling and punctuation one last time."
-  ];
-  var CK = "raison-checklist-v1", done = {};
-  try { done = JSON.parse(localStorage.getItem(CK)) || {}; } catch (e) {}
-  var checks = document.getElementById("checks");
-  checks.innerHTML = CHECK.map(function (c, i) { return '<label><input type="checkbox" data-i="' + i + '"' + (done[i] ? " checked" : "") + '><span>' + c + '</span></label>'; }).join("");
-  function prog() {
-    var n = Object.keys(done).filter(function (k) { return done[k]; }).length;
-    document.getElementById("check-progress").textContent = n === CHECK.length ? "All " + n + " checks done. Your statement is ready to seal." : n + " of " + CHECK.length + " checks done";
-  }
-  checks.addEventListener("change", function (e) { done[e.target.dataset.i] = e.target.checked; try { localStorage.setItem(CK, JSON.stringify(done)); } catch (x) {} prog(); });
-  prog();
+  // reveal on scroll
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 })();
 </script>
 </body>
